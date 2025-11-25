@@ -6,11 +6,18 @@ A powerful and flexible backend API for Notely - a modern note-taking applicatio
 
 - [Features](#features)
 - [Tech Stack](#tech-stack)
+- [Authentication with Supabase](#authentication-with-supabase)
 - [Architecture](#architecture)
 - [Getting Started](#getting-started)
 - [API Documentation](#api-documentation)
 - [Testing](#testing)
 - [Project Structure](#project-structure)
+- [Security Best Practices](#security-best-practices)
+- [Deployment](#deployment)
+- [Contributing](#contributing)
+- [License](#license)
+- [Author](#author)
+- [Resources](#resources)
 
 ## ✨ Features
 
